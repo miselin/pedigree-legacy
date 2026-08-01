@@ -1,4 +1,17 @@
-# The Pedigree Operating System
+# The Pedigree Operating System (legacy snapshot)
+
+> [!IMPORTANT]
+> This repository preserves the Pedigree operating system at a point in time
+> before the current restoration, modernization, and bug-fixing effort. It is
+> a historical artifact, not the active development repository.
+
+For current development, see
+[`miselin/pedigree`](https://github.com/miselin/pedigree). The active mainline
+is receiving substantial AI-assisted maintenance to resolve long-standing
+bugs and stabilize the system. This legacy snapshot predates that AI-assisted
+work; its code was developed without AI assistance.
+
+---
 
 [![Build Status](https://travis-ci.org/miselin/pedigree.svg?branch=develop)](https://travis-ci.org/miselin/pedigree)
 
